@@ -1,14 +1,14 @@
 #
-1.JAVA基础
-2.JVM虚拟机
-3.算法题目
-4.高并发编程
-5.基础框架原理及设计思想(spring、)
-6.JAVA数据结构原理
-7.volatile:MESI缓存一致性，单核CPU缓存修改刷回主存，并通知其他CPU缓存更新。JVM底层OderAccess::fence通过汇编lock add1实现。
-8.CAS:汇编cmpxchg指令实现。
+1.JAVA基础<br>
+2.JVM虚拟机<br>
+3.算法题目<br>
+4.高并发编程<br>
+5.基础框架原理及设计思想(spring、)<br>
+6.JAVA数据结构原理<br>
+7.volatile:MESI缓存一致性，单核CPU缓存修改刷回主存，并通知其他CPU缓存更新。JVM底层OderAccess::fence通过汇编lock add1实现。<br>
+8.CAS:汇编cmpxchg指令实现。<br>
 
-#手册
+#手册<br>
 x86指令:
 https://www.cs.virginia.edu/~evans/cs216/guides/x86.html<br>
 java api:
