@@ -1,3 +1,4 @@
+#
 1.JAVA基础
 2.JVM虚拟机
 3.算法题目
@@ -6,3 +7,6 @@
 6.JAVA数据结构原理
 7.volatile:MESI缓存一致性，单核CPU缓存修改刷回主存，并通知其他CPU缓存更新。JVM底层OderAccess::fence通过汇编lock add1实现。
 8.CAS:汇编cmpxchg指令实现。
+
+#手册
+https://www.cs.virginia.edu/~evans/cs216/guides/x86.html
