@@ -7,6 +7,7 @@
 6.JAVA数据结构原理<br>
 7.volatile:MESI缓存一致性，单核CPU缓存修改刷回主存，并通知其他CPU缓存更新。JVM底层OderAccess::fence通过汇编lock add1实现。<br>
 8.CAS:汇编cmpxchg指令实现。<br>
+9.netty中nio,epoll_create、epoll_ctl、epoll_wait三个指令。
 
 #手册<br>
 x86指令:
