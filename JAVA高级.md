@@ -4,4 +4,4 @@
 4.高并发编程
 5.基础框架原理及设计思想(spring、)
 6.JAVA数据结构原理
-7.volatile:MESI缓存一致性，单核CPU缓存修改刷回主存，并通知其他CPU缓存更新。JVM底层通过lock实现。
+7.volatile:MESI缓存一致性，单核CPU缓存修改刷回主存，并通知其他CPU缓存更新。JVM底层OderAccess::fence通过汇编lock add1实现。
