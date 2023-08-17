@@ -9,7 +9,9 @@
 8.CAS:汇编cmpxchg指令实现。
 
 #手册
-x86指令
+x86指令:
 https://www.cs.virginia.edu/~evans/cs216/guides/x86.html
-java virtual machine special
+java api:
+https://docs.oracle.com/en/java/javase/17/docs/api/index.html
+java virtual machine special:
 https://docs.oracle.com/javase/specs/index.html
