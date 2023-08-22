@@ -2,5 +2,5 @@
 ClassGenerator<br>
 EvaluateMethodGenerator<br>
 
-Java编译:
-javax.tools.JavaCompiler
+rule编译:javax.tools.JavaCompiler
+drools编译:org.kie.memorycompiler.JavaCompiler
