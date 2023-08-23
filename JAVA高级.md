@@ -12,7 +12,8 @@
 
 10.spring观察者模式
 https://juejin.cn/post/7214699255507959869
-
+11.spring事务传播模式
+https://www.baeldung.com/spring-transactional-propagation-isolation
 
 #手册<br>
 x86指令:
