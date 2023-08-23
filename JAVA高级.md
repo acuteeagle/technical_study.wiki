@@ -19,6 +19,8 @@ https://www.baeldung.com/spring-transactional-propagation-isolation<br>
 
 13.代理模式<br>
 
+14.spring扩展修改<br>
+https://juejin.cn/post/7145084738775023646
 
 #手册<br>
 x86指令:
