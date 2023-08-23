@@ -10,6 +10,10 @@
 9.sychronized底层实现。
 9.netty中nio,epoll_create、epoll_ctl、epoll_wait三个指令。<br>
 
+10.spring观察者模式
+https://juejin.cn/post/7214699255507959869
+
+
 #手册<br>
 x86指令:
 https://www.cs.virginia.edu/~evans/cs216/guides/x86.html<br>
