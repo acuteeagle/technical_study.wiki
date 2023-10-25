@@ -2,17 +2,16 @@ A.动态字节技术:
 https://zhenbianshu.github.io/2018/11/control_jvm_byte_code.html
 动态编译
 https://zhenbianshu.github.io/2019/12/play_with_java_dynamic_compile.html
-学习awatch(Java动态字节技术)
-https://yuque.antfin.com/chaos/awatch/pc5axf?spm=ata.13261165.0.0.7f7c82d3csbewe
+
 https://tech.meituan.com/2019/09/05/java-bytecode-enhancement.html
  
 B.osgidemo工程,开发个插件。
 c.rpc框架架构设计。
-https://www.atatech.org/articles/173898?spm=ata.home.0.0.11fd7536HNKSqo&flag_data_from=
+
 d.模版引擎框架设计。
  
 E.类隔离机制。
-https://www.atatech.org/articles/174281?spm=ata.13269325.0.0.651a49faWtzWWb
+
 1.SPI使用
 Dubbo的spi设计
 https://blog.csdn.net/u013095337/article/details/78805914
